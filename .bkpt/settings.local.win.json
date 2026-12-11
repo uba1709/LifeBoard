@@ -1,0 +1,11 @@
+{
+  "debug": {
+    "sessionLocal": {
+      "schemaVersion": 1,
+      "bkptDebug": {
+        "migratedVSCode": true,
+        "workspaceMemoryMigration": "complete"
+      }
+    }
+  }
+}
